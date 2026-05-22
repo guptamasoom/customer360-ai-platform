@@ -1,0 +1,8 @@
+boto3
+pandas
+chromadb
+sentence-transformers
+langchain-text-splitters
+streamlit
+ollama
+torch
